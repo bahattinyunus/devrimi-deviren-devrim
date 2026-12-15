@@ -3,6 +3,8 @@
 > *"İdeal toplum, bireyin kalabalık içinde eriyip yok olduğu sürü düzeni değil; her bir ferdin bütün toplumun vicdanını kendi göğsünde taşıdığı yüksek şahsiyetler birliğidir."*  
 > — **Nurettin Topçu**, *İsyan Ahlâkı*
 
+![Fert-Toplum Sentezi ve Batmayan Güneş](../docs/img/asama-3-batmayan-gunes.jpg)
+
 Modern siyaset ve toplum felsefesinin çözemediği en kadim gerilimlerden biri, **birey (fert)** ile **toplum** arasındaki güç mücadelesidir. *"Müjde"* şiiri üçüncü kıtada bu çatışmayı keskin bir spor ve mücadele metaforuyla adlandırır: **"Fertle toplum arası güreş."** Ardından bu güreşin tek taraflı bir zaferle değil, yüksek bir ahlaki sorumluluk senteziyle sona ereceğini ilan eder: **"Herkes tek tek sırtına toplumu bindirecek."**
 
 ---

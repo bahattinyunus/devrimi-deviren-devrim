@@ -3,6 +3,8 @@
 > *"Eski bir putu devirmek için yola çıkanlar, eğer zihinlerindeki putperestliği yıkmamışlarsa, eski putun kaidesine kendi heykellerini dikmekten başka bir şey yapmazlar."*  
 > — **Ali Şeriati**, *İnsanın Dört Zindanı*
 
+![Statüko ve Öz-Yıkım: Kendi Putunu Deviren Devrim](../docs/img/asama-2-epistemolojik-kopus.jpg)
+
 Tarih boyunca pek çok büyük dönüşüm hareketi, zulmü ve donuklaşmış düzenleri yıkmak iddiasıyla yola çıkmış; fakat zafer kazandıktan kısa bir süre sonra kendi bürokrasisini, kendi dokunulmaz sembollerini ve kendi yeni putlarını üretmiştir. Necip Fazıl'ın *"Müjde"* şiirindeki **"ve bir devrim, evvela devrimi devirecek"** tezi, devrim tarihinin bu en yakıcı trajedisine yöneltilmiş keskin bir felsefi neşterdir.
 
 ---

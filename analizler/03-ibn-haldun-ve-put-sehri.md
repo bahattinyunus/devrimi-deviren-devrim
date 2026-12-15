@@ -3,6 +3,8 @@
 > *"Gerçekdışı Şehir, / Bir kış şafağının kahverengi sisi altında, / Londra Köprüsü'nden akıyordu bir kalabalık, bu kadar çok insanı / Ölümün bozguna uğrattığını hiç düşünmemiştim."*  
 > — **T.S. Eliot**, *Çorak Ülke*
 
+![Put Şehri, Gedikler ve Dağın Sırtındaki Atlılar](../docs/img/asama-1-put-sehri.jpg)
+
 *"Müjde"* şiirinin ilk kıtası, keskin bir mekân ve durum teşhisiyle açılır: Bir yanda **"put şehri"** ve orada **"ayak üstü leş"** haline gelmiş insan; diğer yanda **"kanlı şafak"**, **"gökten üflenen ateş"** ve şehrin surlarındaki **"gediklerden"** içeri sızan **"dağın sırtındaki atlılar"**. Bu tablo, yalnızca poetik bir kurgu değil; **uygarlık sosyolojisi, yabancılaşma eleştirisi ve karmaşık sistemler teorisiyle** birebir örtüşen yapısal bir çöküş modelidir.
 
 ---

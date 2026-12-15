@@ -5,6 +5,8 @@
 [![Kavram Ağı](https://img.shields.io/badge/Kavram%20Ağı-50%20Düğüm%20%7C%2058%20Bağlantı-c94238.svg)](veri/kavram_agi.json)
 [![Etkileşimli Atlas](https://img.shields.io/badge/Web%20Atlası-docs%2Findex.html-7fb685.svg)](docs/index.html)
 
+![Devrimi Deviren Devrim — Epistemolojik Kırılma ve Yeni Nizam](docs/img/hero-banner.jpg)
+
 > *"Bir akıl gelecek ki, akıllar delirecek.*  
 > *Ve bir devrim, evvela devrimi devirecek."*  
 > — **Necip Fazıl Kısakürek**, *Müjde*
@@ -49,6 +51,10 @@ Telif sınırlarına riayet edilerek, eserin üç kıtada kurduğu düşünsel m
   Dünyevi ve duygusal bağlılıkların ötesinde *yalnız iman ve fikir* ekseninin hüküm sürdüğü bu eşikte, mevcut rasyonaliteyi sarsan yeni bir akıl belirir. Bu dönüşüm, geçmişte devrim iddiasıyla kurulup zamanla dogmalaşan eski devrimleri de devirir ve her şeyi gerçek ölçü ve denkliğine oturtur. (Bkz. [01. Epistemolojik Kopuş](analizler/01-epistemolojik-kopus.md) ve [02. Statüko ve Öz-Yıkım](analizler/02-statuko-ve-oz-yikim.md))
 - **III. Aşama — Fert-Toplum Sentezi ve Kozmik Müjde (Yeni Nizam):**  
   Birey ile toplum arasındaki tarihsel mücadele sona erer; herkes tek tek toplumun sorumluluğunu sırtlanır. *İki şak olmuş göklerin* bildirdiği bu haberle, zamanın ve mekânın aşındıramayacağı *batmayan güneş* doğar. (Bkz. [04. İsyan Ahlâkı ve Fert-Toplum](analizler/04-isyan-ahlaki-ve-fert-toplum.md))
+
+| I. Dekonstrüksiyon: Put Şehri | II. Epistemolojik Kırılma | III. Yeni Nizam: Batmayan Güneş |
+| :---: | :---: | :---: |
+| ![Put Şehri ve Kanlı Şafak](docs/img/asama-1-put-sehri.jpg) | ![Akılları Delirten Akıl ve Öz-Yıkım](docs/img/asama-2-epistemolojik-kopus.jpg) | ![Fert-Toplum Sentezi ve Batmayan Güneş](docs/img/asama-3-batmayan-gunes.jpg) |
 
 ---
 
@@ -202,10 +208,15 @@ devrimi-deviren-devrim/
 │   ├── vezin_analizoru.py                     # 7+7 durak, abba kafiye ve fonetik yoğunluk ölçer
 │   └── kavram_grafi_analiz.py                 # Graf doğrulama, BFS yol bulma, Mermaid ve docs senkronizasyonu
 ├── docs/
-│   ├── index.html                             # Etkileşimli web atlası (Kavram Ağı + Alıntılar + Canlı Vezin)
+│   ├── index.html                             # Etkileşimli web atlası (Kavram Ağı + Alıntılar + Canlı Vezin + Galeri)
 │   ├── style.css                              # Koyu obsidyen / parşömen tasarım stili
 │   ├── app.js                                 # İnteraktif SVG graf ve tarayıcı vezin motoru
-│   └── data.js                                # veri/*.json'dan otomatik üretilen web veri paketi
+│   ├── data.js                                # veri/*.json'dan otomatik üretilen web veri paketi
+│   └── img/                                   # Üç aşamalı diyalektik ve hero illüstrasyonları
+│       ├── hero-banner.jpg
+│       ├── asama-1-put-sehri.jpg
+│       ├── asama-2-epistemolojik-kopus.jpg
+│       └── asama-3-batmayan-gunes.jpg
 ├── kaynakca/
 │   └── okuma_listesi.md                       # Disiplinlere göre açıklamalı birincil kaynakça
 └── tests/

@@ -3,6 +3,8 @@
 > *"Aklın en son adımı, aklın sınırlarını aşan sonsuz sayıda şey bulunduğunu kabul etmektir."*  
 > — **Blaise Pascal**, *Düşünceler*
 
+![Epistemolojik Kopuş: Akılları Delirten Akıl ve Öz-Yıkım](../docs/img/asama-2-epistemolojik-kopus.jpg)
+
 Necip Fazıl Kısakürek'in *"Müjde"* şiirinin kalbindeki en çarpıcı kırılma noktası, ikinci kıtadaki **"akılları delirten yeni akıl"** tasavvurudur. İlk bakışta paradoksal ya da irrasyonel bir övgü gibi duran bu imge, gerçekte **akıl düşmanlığı (antirasyonalizm)** değil; yerleşik, pozitivist ve kendi kabuğuna kapanmış bir akıl dizgesinin **epistemolojik sınır krizi** karşısındaki çöküşünün teşhisidir.
 
 Bu inceleme; bu dizenin açtığı düşünsel yarığı **bilim felsefesi, antik felsefe, İslam düşüncesi, varoluşçuluk ve matematiksel mantık** eksenlerinde çözümlemektedir.

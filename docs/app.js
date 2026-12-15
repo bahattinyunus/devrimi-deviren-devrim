@@ -22,6 +22,29 @@
     fert_toplum: "D. Fert-Toplum Sentezi ve Sorumluluk"
   };
 
+  const ASAMA_GORSEL = {
+    asama_1: {
+      src: "img/asama-1-put-sehri.jpg",
+      etiket: "I. Aşama · Dekonstrüksiyon",
+      aciklama: "Put şehrinin çözülüşü, surlardaki gedikler ve dağın sırtındaki atlılar."
+    },
+    asama_2: {
+      src: "img/asama-2-epistemolojik-kopus.jpg",
+      etiket: "II. Aşama · Epistemolojik Kırılma",
+      aciklama: "Eski ölçülerin yıkılışı, öz-yıkım ve akılları aşan üst-idrak küresi."
+    },
+    asama_3: {
+      src: "img/asama-3-batmayan-gunes.jpg",
+      etiket: "III. Aşama · Yeni Nizam",
+      aciklama: "Sırtına toplumu bindiren şahsiyet ve iki şak olmuş gökten doğan batmayan güneş."
+    },
+    butun: {
+      src: "img/hero-banner.jpg",
+      etiket: "Bütüncül Diyalektik",
+      aciklama: "Put şehrinden epistemolojik kırılmaya ve batmayan güneşe uzanan bütünleşik ufuk."
+    }
+  };
+
   const SESLI = new Set(["a", "e", "ı", "i", "o", "ö", "u", "ü"]);
   const TURKCE_HARF = /[abcçdefgğhıijklmnoöprsştuüvyz]/;
   const SERT_SURTUNMELI = new Set(["f", "s", "ş", "h"]);
@@ -201,7 +224,23 @@
           .join("")
       : `<p style="font-size:0.84rem; color:var(--text-muted);">Bu düğüme doğrudan bağlı alıntı bulunmuyor.</p>`;
 
+    const gorsel = ASAMA_GORSEL[dugum.asama] || ASAMA_GORSEL.butun;
+
     panel.innerHTML = `
+      <div
+        class="detail-stage-visual"
+        role="button"
+        tabindex="0"
+        data-lightbox-src="${gorsel.src}"
+        data-lightbox-title="${dugum.ad} — ${gorsel.etiket}"
+        data-lightbox-caption="${gorsel.aciklama}"
+      >
+        <img src="${gorsel.src}" alt="${dugum.ad} (${gorsel.etiket})" />
+        <div class="detail-stage-caption">
+          <span>${gorsel.etiket}</span>
+          <span>Büyütmek için tıklayın</span>
+        </div>
+      </div>
       <div>
         <span class="badge">${dugum.kategori}</span>
         <span class="badge">${dugum.asama}</span>
@@ -409,10 +448,80 @@
     document.getElementById("meter-input")?.addEventListener("input", vezinHesapla);
     document.getElementById("meter-pattern")?.addEventListener("change", vezinHesapla);
 
+    galeriyiKur();
+
     const dugumMap = Object.fromEntries(DATA.kavramlar.map((d) => [d.id, d]));
     grafiCiz();
     detayGuncelle(dugumMap[seciliDugumId] || DATA.kavramlar[0]);
     alintilariCiz();
     vezinHesapla();
   });
+
+  function lightboxAc(src, baslik, aciklama) {
+    const modal = document.getElementById("lightbox-modal");
+    const img = document.getElementById("lightbox-img");
+    const title = document.getElementById("lightbox-title");
+    const caption = document.getElementById("lightbox-caption");
+    if (!modal || !img || !title || !caption) return;
+
+    img.src = src;
+    img.alt = baslik || "";
+    title.textContent = baslik || "";
+    caption.textContent = aciklama || "";
+    modal.hidden = false;
+    modal.classList.add("open");
+  }
+
+  function lightboxKapat() {
+    const modal = document.getElementById("lightbox-modal");
+    const img = document.getElementById("lightbox-img");
+    if (!modal) return;
+    modal.classList.remove("open");
+    modal.hidden = true;
+    if (img) img.src = "";
+  }
+
+  function galeriyiKur() {
+    const modal = document.getElementById("lightbox-modal");
+    const closeBtn = document.getElementById("lightbox-close");
+
+    document.addEventListener("click", (e) => {
+      const lightboxTetik = e.target.closest("[data-lightbox-src]");
+      if (lightboxTetik) {
+        lightboxAc(
+          lightboxTetik.dataset.lightboxSrc,
+          lightboxTetik.dataset.lightboxTitle,
+          lightboxTetik.dataset.lightboxCaption
+        );
+        return;
+      }
+
+      const filtreBtn = e.target.closest("[data-filter-stage]");
+      if (filtreBtn) {
+        const hedefAsama = filtreBtn.dataset.filterStage;
+        const stageSelect = document.getElementById("filter-stage");
+        const graphTabBtn = document.querySelector('.tab-btn[data-tab="graph"]');
+        if (stageSelect) stageSelect.value = hedefAsama;
+        if (graphTabBtn) graphTabBtn.click();
+        grafiCiz();
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        lightboxKapat();
+        return;
+      }
+      if ((e.key === "Enter" || e.key === " ") && document.activeElement?.hasAttribute("data-lightbox-src")) {
+        e.preventDefault();
+        const el = document.activeElement;
+        lightboxAc(el.dataset.lightboxSrc, el.dataset.lightboxTitle, el.dataset.lightboxCaption);
+      }
+    });
+
+    closeBtn?.addEventListener("click", lightboxKapat);
+    modal?.addEventListener("click", (e) => {
+      if (e.target === modal) lightboxKapat();
+    });
+  }
 })();
