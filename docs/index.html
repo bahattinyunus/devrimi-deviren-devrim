@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devrimi Deviren Devrim — Epistemolojik Kırılma ve Kavram Ağı</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">devrimi-deviren-devrim · İnteraktif Düşünce Atlası</div>
+      <h1>Devrimi Deviren Devrim: Epistemolojik Kırılma ve Yeni Nizam</h1>
+      <p class="hero-quote">
+        "Bir akıl gelecek ki, akıllar delirecek.<br />
+        Ve bir devrim, evvela devrimi devirecek." — Necip Fazıl Kısakürek
+      </p>
+      <div id="stats-strip" class="stats-strip"></div>
+    </div>
+  </header>
+
+  <nav class="tabs-bar" aria-label="Bölümler">
+    <button class="tab-btn active" data-tab="graph">1. Kavram Ağı Haritası</button>
+    <button class="tab-btn" data-tab="quotes">2. Alıntılar Kütüphanesi</button>
+    <button class="tab-btn" data-tab="meter">3. Canlı 14'lü Vezin &amp; Fonetik</button>
+  </nav>
+
+  <main class="container">
+    <!-- Sekme 1: Kavram Ağı -->
+    <section id="tab-graph" class="tab-panel active">
+      <div class="controls-row">
+        <div class="control-group">
+          <label for="filter-stage">Aşama:</label>
+          <select id="filter-stage">
+            <option value="hepsi">Tüm Aşamalar</option>
+            <option value="asama_1">I. Dekonstrüksiyon</option>
+            <option value="asama_2">II. Epistemolojik Kırılma</option>
+            <option value="asama_3">III. Yeni Nizam</option>
+            <option value="butun">Bütüncül</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="filter-category">Kategori:</label>
+          <select id="filter-category">
+            <option value="hepsi">Tüm Kategoriler</option>
+            <option value="imge">Şiir İmgeleri</option>
+            <option value="kuram">Kuramlar</option>
+            <option value="dusunur">Düşünürler</option>
+          </select>
+        </div>
+        <div class="control-group" style="flex:1; min-width:200px;">
+          <label for="filter-search">Ara:</label>
+          <input id="filter-search" type="text" placeholder="Kavram, düşünür veya eser ara..." style="width:100%;" />
+        </div>
+      </div>
+
+      <div class="graph-layout">
+        <div class="graph-canvas-card">
+          <div class="legend-bar">
+            <span><i class="legend-dot" style="background:#c94238;"></i>Şiir İmgesi</span>
+            <span><i class="legend-dot" style="background:#4f9da6;"></i>Kuram / Teori</span>
+            <span><i class="legend-dot" style="background:#e5a93c;"></i>Düşünür / Kaynak</span>
+            <span style="margin-left:auto;">Düğüme tıklayarak bağlantıları ve alıntıları inceleyin</span>
+          </div>
+          <svg id="graph-svg" viewBox="0 0 980 600" role="img" aria-label="Disiplinlerarası Kavram Ağı"></svg>
+        </div>
+
+        <aside id="node-detail" class="detail-card" aria-live="polite"></aside>
+      </div>
+    </section>
+
+    <!-- Sekme 2: Alıntılar -->
+    <section id="tab-quotes" class="tab-panel">
+      <div class="controls-row">
+        <div class="control-group">
+          <label for="quote-theme">Tema:</label>
+          <select id="quote-theme">
+            <option value="hepsi">Tüm Temalar</option>
+            <option value="ust_akil">A. Akıllar Delirecek (Üst-Akıl)</option>
+            <option value="oz_yikim">B. Devrimi Deviren Devrim</option>
+            <option value="put_sehri">C. Put Şehri ve Yabancılaşma</option>
+            <option value="fert_toplum">D. Fert-Toplum Sentezi</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="quote-type">Tür:</label>
+          <select id="quote-type">
+            <option value="hepsi">Tümü</option>
+            <option value="dogrudan_alinti">Doğrudan Alıntı</option>
+            <option value="kavramsal_ozet">Kavramsal Özet</option>
+          </select>
+        </div>
+        <div class="control-group" style="flex:1; min-width:200px;">
+          <label for="quote-search">Ara:</label>
+          <input id="quote-search" type="text" placeholder="Yazar, eser veya kavram ara..." style="width:100%;" />
+        </div>
+      </div>
+
+      <div id="quotes-grid" class="quotes-grid"></div>
+    </section>
+
+    <!-- Sekme 3: Canlı Vezin ve Fonetik -->
+    <section id="tab-meter" class="tab-panel">
+      <div class="meter-grid">
+        <div class="card">
+          <h2 style="font-family:var(--font-serif); margin-bottom:0.4rem;">Metin Girişi</h2>
+          <p style="font-size:0.86rem; color:var(--text-muted);">
+            Türkçe hece sayımını, durak dengesini ve sert sürtünmeli (<code>-ş</code>) ünsüz yoğunluğunu anlık olarak ölçün.
+          </p>
+          <div class="control-group" style="margin-top:0.75rem;">
+            <label for="meter-pattern">Hedef Durak Kalıbı:</label>
+            <select id="meter-pattern">
+              <option value="7+7">7 + 7 (14'lü Hece)</option>
+              <option value="6+5">6 + 5 (11'li Hece)</option>
+              <option value="4+4+3">4 + 4 + 3 (11'li Hece)</option>
+              <option value="4+4">4 + 4 (8'li Hece)</option>
+            </select>
+          </div>
+          <textarea id="meter-input" class="meter-textarea">Gönülde yanar durur eski devirden ateş;
+Surlarda açar gedik yeni bir çağ gelecek;
+Kendi putunu yıkan hakikati bilecek;
+Ufuktan doğar artık hiç batmayan bir güneş.</textarea>
+        </div>
+
+        <div class="card">
+          <h2 style="font-family:var(--font-serif); margin-bottom:0.4rem;">Yapısal ve Fonetik Rapor</h2>
+          <div id="meter-output"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <code>devrimi-deviren-devrim</code> · MIT Lisansı ·
+    Veriler <code>veri/kavram_agi.json</code> ve <code>veri/alintilar.json</code> dosyalarından senkronize edilmektedir.
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
