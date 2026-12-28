@@ -1,5 +1,8 @@
 # Devrimi Deviren Devrim: Epistemolojik Kırılma, Öz-Yıkım ve Yeni Nizam Manifestosu
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 [![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-e5a93c.svg)](LICENSE)
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-4f9da6.svg)](araclar/vezin_analizoru.py)
 [![Kavram Ağı](https://img.shields.io/badge/Kavram%20Ağı-50%20Düğüm%20%7C%2058%20Bağlantı-c94238.svg)](veri/kavram_agi.json)
