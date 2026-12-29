@@ -291,3 +291,10 @@ python -m unittest discover -s tests -v
 - **Kaynakça:** Disiplinlere göre ayrılmış ayrıntılı okumalar için [kaynakca/okuma_listesi.md](kaynakca/okuma_listesi.md) dosyasına bakınız.
 - **Katkıda Bulunma:** Yeni analiz makaleleri, alıntılar veya graf bağlantıları eklemek için [CONTRIBUTING.md](CONTRIBUTING.md) adımlarını izleyebilirsiniz.
 - **Lisans ve Telif:** Bu depodaki özgün analiz metinleri, veri dosyaları, web arayüzü ve Python betikleri [MIT Lisansı](LICENSE) ile paylaşılmıştır. İncelenen edebi eserin (*Müjde*) ve telif korumasındaki diğer metinlerin tüm hakları eser sahiplerine, varislerine ve ilgili yayınevlerine aittir; bu depo kapsamında yalnızca akademik, felsefi ve eleştirel inceleme amacıyla kısa iktibaslar ve kavramsal çözümlemeler yapılmıştır.
+
+---
+
+<p align="center">
+  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
+  <sub>— Bediüzzaman Said Nursî</sub>
+</p>
